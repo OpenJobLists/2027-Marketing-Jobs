@@ -1,0 +1,30 @@
+# 2027 US Marketing & Growth Jobs — US Internships
+
+<p align="center">
+  <img src="https://img.shields.io/badge/17%20US%20Jobs-2563EB?style=for-the-badge" alt="17 US Jobs">
+  <img src="https://img.shields.io/badge/Updated-2026--12--09-10B981?style=for-the-badge" alt="Updated 2026-12-09">
+</p>
+
+[Back to 2027 US Marketing & Growth Jobs](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists)
+
+---
+
+| Company | Position | Location | Salary | Apply | Age |
+|---|---|---|---|---|---|
+| <strong>Clera</strong> | Growth & Marketing Intern / New-Grad | San Francisco, CA | — | <a href="https://jobs.ashbyhq.com/Clera/5bcfc047-a593-407d-8c3b-c63f07f85edc/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 0d |
+| <strong>Crusoe</strong> | Communications Intern | San Francisco, CA +1 | — | <a href="https://jobs.ashbyhq.com/Crusoe/a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 1d |
+| <strong>Crusoe</strong> | Content and Social Media Marketing Intern | San Francisco, CA | — | <a href="https://jobs.ashbyhq.com/Crusoe/c73e5d49-fcc0-4a27-97aa-020183b9002c/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 1d |
+| <strong>Crusoe</strong> | Digital Design Intern | San Francisco, CA | — | <a href="https://jobs.ashbyhq.com/Crusoe/904d72f0-abf2-4c83-9819-8deb52f9c8a8/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 1d |
+| <strong>Crusoe</strong> | Marketing Events Intern | San Francisco, CA +1 | — | <a href="https://jobs.ashbyhq.com/Crusoe/356ee00e-82a8-4b54-9a13-12f5adf25aca/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 1d |
+| <strong>MUBI</strong> | Communications Intern, US | New York, NY | $600/mo | <a href="https://jobs.ashbyhq.com/MUBI/bd6c6675-608a-4240-b0c6-bb201c437e3f/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 7d |
+| <strong>Meshy</strong> | Marketing Intern, North America (B2B Events & Growth) | San Francisco Bay Area, CA | — | <a href="https://jobs.ashbyhq.com/meshy/0b471661-131a-4a91-9ae0-5a99bef62591/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 13d |
+| <strong>Illumio</strong> | Content Strategist Intern | Sunnyvale, CA | $37/hr | <a href="https://jobs.ashbyhq.com/illumio/579db2b8-a67c-487c-827e-af88c8bceba8/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 15d |
+| <strong>Parspec</strong> | Product Marketing Manager Intern | San Mateo, CA | — | <a href="https://jobs.ashbyhq.com/parspec/abbea999-9113-4e40-9f07-f462f2cd0edc/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 27d |
+| <strong>Base Power</strong> | Video Content Intern | Austin, TX | — | <a href="https://jobs.ashbyhq.com/base-power/78e16b51-faf1-4c80-93d5-8c3b078195ee/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 40d |
+| <strong>Amplify</strong> | Summer 2027: Marketing Intern | Remote, US | $25/hr | <a href="https://jobs.ashbyhq.com/amplify/c99b2457-451b-4a7b-a874-e50b955288f5/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 50d |
+| <strong>Melotech</strong> | Growth Associate (Intern) | New York, NY (Remote) | — | <a href="https://jobs.ashbyhq.com/melotech/011cb274-6822-446f-a85e-c84ab59d46a0/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 54d |
+| <strong>Maticrobots</strong> | Product Design Intern | Menlo Park, CA | — | <a href="https://jobs.ashbyhq.com/MaticRobots/655f8bb2-26f0-4324-acd6-f9c0d0d24f6b/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 55d |
+| <strong>Base Power</strong> | Organic Social Content Intern | Austin, TX | — | <a href="https://jobs.ashbyhq.com/base-power/c52ee85f-368f-4fdf-ad6d-b44b5c4a9977/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 77d |
+| <strong>Base Power</strong> | Growth Intern | Austin, TX | — | <a href="https://jobs.ashbyhq.com/base-power/21470d4f-c3bd-4e04-a15a-2b45f8fe7b64/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 81d |
+| <strong>Base Power</strong> | Design Intern | Austin, TX | — | <a href="https://jobs.ashbyhq.com/base-power/5edd4bd5-ed18-4bb6-bad4-ab67d95f00bd/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 85d |
+| <strong>Base Power</strong> | Member Experience Intern | Austin, TX | — | <a href="https://jobs.ashbyhq.com/base-power/bef96e47-d08d-4717-a2be-28975b367a89/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 85d |
