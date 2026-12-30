@@ -1,14 +1,14 @@
 # 2027 US Marketing & Growth Jobs: Remote (US)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/66%20US%20Jobs-2563EB?style=for-the-badge" alt="66 US Jobs">
+  <img src="https://img.shields.io/badge/75%20US%20Jobs-2563EB?style=for-the-badge" alt="75 US Jobs">
   <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-Marketing-Jobs&utm_source=github&utm_medium=subpage_badge&utm_campaign=2027-Marketing-Jobs&utm_content=remote">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
   </a>
 </p>
 
-[Back to 2027 US Marketing & Growth Jobs](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:25 UTC*
+[Back to 2027 US Marketing & Growth Jobs](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:34 UTC*
 
 ---
 
@@ -17,8 +17,12 @@
 
 | Company | Position | Location | Salary | Apply | Age |
 |---|---|---|---|---|---|
+| <strong>Sprypointservices</strong> | Demand Generation Specialist | United States (Remote) | - | <a href="https://jobs.lever.co/sprypointservices/cfafc000-5a1e-4d38-b2e4-9e70dd832b30"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 7d |
+| <strong>Neighbor</strong> | Performance Marketing Lead | Remote, Utah | - | <a href="https://jobs.lever.co/neighbor/72a6c2b5-3fab-4a96-ba4e-02911d1c105c"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 11d |
 | <strong>Imo Online</strong> | Sr. Product Marketing Manager - Life Sciences | United States +1 (Remote) | $130k–$150k | <a href="https://jobs.lever.co/imo-online/8f18c94c-3708-4764-bf1a-fe1ab9f2044e"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 12d |
 | <strong>Imo Online</strong> | Sr. Client Executive - Enterprise Sales, Provider Market | United States (Remote) | $120k–$150k | <a href="https://jobs.lever.co/imo-online/c46aaaca-e1d1-4251-856c-30151efe17f0"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 14d |
+| <strong>Alma</strong> | Marketing & Content Lead | San Francisco, CA (Remote) | - | <a href="https://jobs.ashbyhq.com/tryalma/af0ceb76-d556-48d6-b463-ad0e8d63357d/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 15d |
+| <strong>ARB Interactive</strong> | Social Media Manager | United States (Remote) | - | <a href="https://jobs.ashbyhq.com/arb-interactive/a18f4656-5474-4ec2-96fb-1e8634c9977c/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 15d |
 | <strong>Digs</strong> | Senior Product Marketing Manager | Vancouver, WA (Remote) | $125k–$140k | <a href="https://job-boards.greenhouse.io/digs/jobs/4735872006"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 19d |
 | <strong>Chambercardio</strong> | Executive Business Partner & Marketing Coordinator | Washington, DC (Remote) | - | <a href="https://jobs.ashbyhq.com/chambercardio/0ce55b84-b3ff-4a15-b709-140911ad1486/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 21d |
 | <strong>Jerry.ai</strong> | Conversion Copywriter, Growth | Chicago, IL +7 (Remote) | $100k–$145k | <a href="https://jobs.ashbyhq.com/Jerry.ai/8663ffe9-0910-4c9c-bda7-ed08f06ef3e4/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
@@ -37,6 +41,9 @@
 | <strong>Adaption</strong> | Community Programs Specialist | United States (Remote) | - | <a href="https://jobs.ashbyhq.com/adaption/0e90e257-1c17-4df3-8d27-5bf7a74a9f04/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 30d |
 | <strong>Miovision</strong> | Program Lead, State DOT Strategic Initiatives | United States (Remote) | - | <a href="https://jobs.ashbyhq.com/miovision/464e69d6-96be-46a5-a919-073c94056501/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 34d |
 | <strong>Lgads</strong> | Senior Manager, Integrated Marketing & Communications | Remote, US | - | <a href="https://jobs.ashbyhq.com/lgads/c22fc893-e11b-4698-bdf8-687a5151b375/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 35d |
+| <strong>Matillion</strong> | Director, Partner Marketing Programs | United States (Remote) | - | <a href="https://jobs.lever.co/matillion/88ee7946-19ba-4f7c-bdaa-b567775b9eb4"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 35d |
+| <strong>ARB Interactive</strong> | User Acquisition Manager | United States (Remote) | - | <a href="https://jobs.ashbyhq.com/arb-interactive/d9f5cc20-cc37-46f1-b1a2-a69ab5d583f7/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 36d |
+| <strong>Archive</strong> | Head of Marketing | Remote, US | $200k–$250k | <a href="https://jobs.ashbyhq.com/archive/377571db-c31e-4d94-bb52-2bb0468c653d/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 36d |
 | <strong>Archy</strong> | Event Marketing Manager, Archy Hosted Events | United States (Remote) | $70k–$90k | <a href="https://jobs.ashbyhq.com/Archy/7f75f715-7e1b-405c-80f9-248de48d50e9/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 39d |
 | <strong>Coder</strong> | Paid Media Manager | United States (Remote) | $97k–$149k | <a href="https://jobs.ashbyhq.com/coder/f40d1641-1d16-4082-bcb6-18eea4b4c98d/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 40d |
 | <strong>Epic Kids Inc.</strong> | Senior Business Analyst & Growth Strategy Partner | Remote, US | $130k–$160k | <a href="https://job-boards.greenhouse.io/epickids/jobs/8211098003"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 40d |
@@ -48,11 +55,13 @@
 | <strong>Onebrief</strong> | Field Marketing Manager | United States (Remote) | $115k–$140k | <a href="https://jobs.ashbyhq.com/onebrief/d599bd85-9294-41fe-b746-03f93c441307/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 47d |
 | <strong>Adaption</strong> | Founding Growth Marketer | United States +3 (Remote) | - | <a href="https://jobs.ashbyhq.com/adaption/6ae32c06-95d6-45fe-8bd0-5c3040d7c5d4/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 49d |
 | <strong>Adaption</strong> | Product and Content Marketer | United States +3 (Remote) | - | <a href="https://jobs.ashbyhq.com/adaption/56a05b5a-2482-49bb-a116-be7bc90c5a16/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 49d |
-| <strong>Deepgram</strong> | New Media & Social Lead | Remote, US | $175k–$215k | <a href="https://jobs.ashbyhq.com/Deepgram/c4477ce6-29db-45e8-b2cd-01ff2292b4a8/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 49d |
 | <strong>N8n</strong> | Head of Demand Generation | United States (Remote) | - | <a href="https://jobs.ashbyhq.com/n8n/d25034a8-b0be-4c2d-bffe-194b7caff736/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 49d |
 | <a href="https://1password.com"><strong>1Password</strong></a> | Senior Staff Performance Marketing Manager | Remote, US | - | <a href="https://jobs.ashbyhq.com/1password/cc415c4c-b0c5-4170-9dc3-08d94df7d98e/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 50d |
+| <strong>Deepgram</strong> | New Media & Social Lead | Remote, US | $175k–$215k | <a href="https://jobs.ashbyhq.com/Deepgram/c4477ce6-29db-45e8-b2cd-01ff2292b4a8/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 50d |
 | <strong>Higharc</strong> | Growth Lead | Remote, Durham, NC | - | <a href="https://jobs.ashbyhq.com/Higharc/3daadaa7-c407-4be4-b678-414f843d2330/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 53d |
+| <strong>ARB Interactive</strong> | Senior User Acquisition Manager | United States (Remote) | - | <a href="https://jobs.ashbyhq.com/arb-interactive/5b81de1c-2dca-4d03-b828-ef1a671eba90/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 57d |
 | <strong>Gr0</strong> | Senior Campaign Manager, Paid Social (Pacific Time Hours) | Los Angeles, CA (Remote) | - | <a href="https://jobs.lever.co/gr0/98b24af0-4c99-49e6-9987-bfb52dc82c16"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 57d |
+| <strong>Archive</strong> | Brand Growth Director | Remote, US +1 | $150k–$185k | <a href="https://jobs.ashbyhq.com/archive/6b913463-31d0-4c17-ba84-22254d1f523b/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 61d |
 | <strong>Nash</strong> | GTM Engineer | Remote, US | - | <a href="https://jobs.ashbyhq.com/Nash/9d8d5ebb-f2f4-483c-b1a6-0ffe0e3e9805/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 61d |
 | <a href="https://cohere.com"><strong>Cohere</strong></a> | Head of Marketing Operations | San Francisco, CA +2 (Remote) | - | <a href="https://jobs.ashbyhq.com/cohere/247a481a-21cc-4829-94c7-8447b692c89e/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 62d |
 | <strong>Opusclip</strong> | Influencer Partnership Manager | Los Angeles, CA (Remote) | $110k–$150k | <a href="https://jobs.ashbyhq.com/opusclip/f5eaf3cf-67fb-4998-8b1a-6e09f3705cc2/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 62d |
